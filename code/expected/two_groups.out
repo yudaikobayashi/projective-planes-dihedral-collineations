@@ -1,0 +1,11 @@
+Theorem C3 (Z4), n = 1 mod 4 and n = 0 mod 4, all k, n <= 1000: 94441 cases, disagreements 0
+  n = 12: allowed k = [4, 12]
+  n = 20: allowed k = [0, 4, 8, 12, 16, 20]
+  n = 24: allowed k = [0, 8, 16, 24]
+  n = 28: allowed k = [4, 12, 20, 28]
+Theorem C4 (Q8), n = 1 mod 4, n <= 257, (t, x_i, x_j, x_k) mod 16: 67220 cases (5631 pass), disagreements 0
+Theorem C5 (D4, n = 1 mod 4, triangle-triangle type), all k, three sign components + trivial, n <= 1000: 16831 cases, disagreements 0
+  (C, a)-homology type D4 (n = 1 mod 8): 62 orders, failures 0
+Theorem C7 (D4, n = 0 mod 4, type (II, II*)): 235 orders n <= 1000, disagreements 0
+  type (I, I) (inside one (C, a)-elation group, n = 0 mod 8): 118 orders, failures 0
+OK

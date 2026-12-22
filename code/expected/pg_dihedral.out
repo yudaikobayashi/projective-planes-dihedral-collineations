@@ -1,0 +1,65 @@
+q = 3 (v = 13)
+  p =  3 generic     points (fix, len 2, len p, regular) = (1, 0, 4, 0), lines = (1, 0, 4, 0) G3 a'=0 A=0; dim E+ = 4; ok
+  p =  3 same axis   points (fix, len 2, len p, regular) = (4, 0, 1, 1), lines = (2, 1, 3, 0) ; dim E+ = 3; ok
+  p =  3 same centre points (fix, len 2, len p, regular) = (2, 1, 3, 0), lines = (4, 0, 1, 1) ; dim E+ = 3; ok
+q = 4 (v = 21)
+  p =  3 generic     points (fix, len 2, len p, regular) = (1, 1, 4, 1), lines = (1, 1, 4, 1) G2 a'=2 A=1; dim E+ = 6; ok
+  p =  5 generic     points (fix, len 2, len p, regular) = (1, 0, 4, 0), lines = (1, 0, 4, 0) G1 a'=0 A=0; dim E+ = 4; ok
+q = 5 (v = 31)
+  p =  3 generic     points (fix, len 2, len p, regular) = (1, 0, 6, 2), lines = (1, 0, 6, 2) G1 a'=0 A=0; dim E+ = 10; ok
+  p =  5 generic     points (fix, len 2, len p, regular) = (1, 0, 6, 0), lines = (1, 0, 6, 0) G3 a'=0 A=0; dim E+ = 6; ok
+  p =  5 same axis   points (fix, len 2, len p, regular) = (6, 0, 1, 2), lines = (2, 2, 5, 0) ; dim E+ = 5; ok
+  p =  5 same centre points (fix, len 2, len p, regular) = (2, 2, 5, 0), lines = (6, 0, 1, 2) ; dim E+ = 5; ok
+q = 7 (v = 57)
+  p =  3 generic     points (fix, len 2, len p, regular) = (1, 1, 8, 5), lines = (1, 1, 8, 5) G2 a'=2 A=1; dim E+ = 18; ok
+  p =  7 generic     points (fix, len 2, len p, regular) = (1, 0, 8, 0), lines = (1, 0, 8, 0) G3 a'=0 A=0; dim E+ = 8; ok
+  p =  7 same axis   points (fix, len 2, len p, regular) = (8, 0, 1, 3), lines = (2, 3, 7, 0) ; dim E+ = 7; ok
+  p =  7 same centre points (fix, len 2, len p, regular) = (2, 3, 7, 0), lines = (8, 0, 1, 3) ; dim E+ = 7; ok
+q = 8 (v = 73)
+  p =  3 generic     points (fix, len 2, len p, regular) = (1, 0, 8, 8), lines = (1, 0, 8, 8) G1 a'=0 A=0; dim E+ = 24; ok
+  p =  7 generic     points (fix, len 2, len p, regular) = (1, 1, 8, 1), lines = (1, 1, 8, 1) G2 a'=2 A=1; dim E+ = 10; ok
+q = 9 (v = 91)
+  p =  3 generic     points (fix, len 2, len p, regular) = (1, 0, 10, 10), lines = (1, 0, 10, 10) G3 a'=0 A=0; dim E+ = 30; ok
+  p =  3 same axis   points (fix, len 2, len p, regular) = (10, 0, 1, 13), lines = (2, 4, 9, 9) ; dim E+ = 27; ok
+  p =  3 same centre points (fix, len 2, len p, regular) = (2, 4, 9, 9), lines = (10, 0, 1, 13) ; dim E+ = 27; ok
+  p =  5 generic     points (fix, len 2, len p, regular) = (1, 0, 10, 4), lines = (1, 0, 10, 4) G1 a'=0 A=0; dim E+ = 18; ok
+q = 11 (v = 133)
+  p =  3 generic     points (fix, len 2, len p, regular) = (1, 0, 12, 16), lines = (1, 0, 12, 16) G1 a'=0 A=0; dim E+ = 44; ok
+  p =  5 generic     points (fix, len 2, len p, regular) = (1, 1, 12, 7), lines = (1, 1, 12, 7) G2 a'=2 A=1; dim E+ = 26; ok
+  p = 11 generic     points (fix, len 2, len p, regular) = (1, 0, 12, 0), lines = (1, 0, 12, 0) G3 a'=0 A=0; dim E+ = 12; ok
+  p = 11 same axis   points (fix, len 2, len p, regular) = (12, 0, 1, 5), lines = (2, 5, 11, 0) ; dim E+ = 11; ok
+  p = 11 same centre points (fix, len 2, len p, regular) = (2, 5, 11, 0), lines = (12, 0, 1, 5) ; dim E+ = 11; ok
+q = 13 (v = 183)
+  p =  3 generic     points (fix, len 2, len p, regular) = (1, 1, 14, 23), lines = (1, 1, 14, 23) G2 a'=2 A=1; dim E+ = 60; ok
+  p =  7 generic     points (fix, len 2, len p, regular) = (1, 0, 14, 6), lines = (1, 0, 14, 6) G1 a'=0 A=0; dim E+ = 26; ok
+  p = 13 generic     points (fix, len 2, len p, regular) = (1, 0, 14, 0), lines = (1, 0, 14, 0) G3 a'=0 A=0; dim E+ = 14; ok
+  p = 13 same axis   points (fix, len 2, len p, regular) = (14, 0, 1, 6), lines = (2, 6, 13, 0) ; dim E+ = 13; ok
+  p = 13 same centre points (fix, len 2, len p, regular) = (2, 6, 13, 0), lines = (14, 0, 1, 6) ; dim E+ = 13; ok
+Desarguesian controls: 29 types, failures 0
+Negative controls (orbit tables of the theorems evaluated at false orders):
+  Theorem A, triangle type a' = 2: n = 15, p = 7           sign component False Lemma D False fails (as stated)
+  Theorem A, triangle type a' = 2: n = 35, p = 17          sign component False Lemma D False fails (as stated)
+  Theorem A, triangle type a' = 2: n = 39, p = 19          sign component False Lemma D False fails (as stated)
+  Theorem A, triangle type a' = 2: n = 40, p = 3           sign component False Lemma D False fails (as stated)
+  Theorem A, triangle type a' = 2: n = 40, p = 13          sign component False Lemma D False fails (as stated)
+  Theorem A, triangle type a' = 2: n = 55, p = 3           sign component False Lemma D False fails (as stated)
+  Theorem A, triangle type a' = 2: n = 56, p = 5           sign component False Lemma D False fails (as stated)
+  Theorem A, triangle type a' = 2: n = 51, p = 5           sign component False Lemma D False fails (as stated)
+  Theorem B (odd), same centre: n = 15, p = 3              sign component False Lemma D False fails (as stated)
+  Theorem B (odd), same centre: n = 15, p = 5              sign component False Lemma D False fails (as stated)
+  Theorem B (odd), same centre: n = 35, p = 5              sign component False Lemma D False fails (as stated)
+  Theorem B (odd), same centre: n = 35, p = 7              sign component False Lemma D False fails (as stated)
+  Theorem B (odd), same centre: n = 55, p = 5              sign component False Lemma D False fails (as stated)
+  Theorem B (odd), same centre: n = 55, p = 11             sign component False Lemma D False fails (as stated)
+  Theorem B (odd), same centre: n = 65, p = 5              sign component True  Lemma D False fails (as stated)
+  Theorem B (odd), same centre: n = 65, p = 13             sign component True  Lemma D False fails (as stated)
+  Theorem B (odd), same centre: n = 85, p = 17             sign component True  Lemma D False fails (as stated)
+  B (even, formal), same centre: n = 12, p = 3             sign component False Lemma D False fails (as stated)
+  B (even, formal), same centre: n = 28, p = 7             sign component False Lemma D False fails (as stated)
+  B (even, formal), same centre: n = 44, p = 11            sign component False Lemma D False fails (as stated)
+  B (even, formal), same centre: n = 292, p = 73           sign component True  Lemma D False fails (as stated)
+  Corollary A1, a' = n+1: n = 85, p = 3                    sign component False Lemma D False fails (as stated)
+  Corollary A1, a' = n+1: n = 85, p = 7                    sign component False Lemma D False fails (as stated)
+  Corollary A1, a' = n+1: n = 117, p = 29                  sign component True  Lemma D False fails (as stated)
+Negative controls passing (should be 0): 0
+OK

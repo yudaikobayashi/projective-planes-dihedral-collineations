@@ -1,0 +1,12 @@
+Generic D_p, n <= 1000 (non-square, n != 2 mod 4): subtypes G1 1151, G2 36790, G3 25240; R = A (mod 2) and pR = N - A in every case
+Theorem A (a), sign component = (n, (-1)^{N/2} (p*)^A)_q = 1 for all q: 63181 cases (all n), disagreements 0
+Theorem A (a), sign component = [A even or (n, p*)_q = 1], n passing Bruck-Ryser: 50646 cases, disagreements 0
+Theorem A (b)(c), Lemma D over K+ = [A even or n in N(K/K+) (n = 0,3 mod 4) / N(L/K+) sharp (n = 1 mod 4)], BR: 50646 cases, disagreements 0
+Theorem A as stated: sign component and Lemma D both hold = [A even or ord_p(r) odd for every r != p with v_r(n) odd], BR: 50646 cases (12373 excluded), disagreements 0
+  prime condition holds but (n, p*)_q = -1 for some q (A odd): 0 cases (so (a) follows from the prime condition)
+  even n where the prime r = 2 matters in the prime condition: 20 cases, (n, p) = [(288, 41), (392, 17), (800, 17)]
+Corollary A1 (n = 1 mod 4, a' = n+1, A = (n+1)/2 odd): sign + Lemma D = ord_p(r) odd for r | n to an odd power: 196 cases, disagreements 0
+Theorem A'' (Dic_p, n = 3 mod 4, types (alpha), (gamma)), sign component = [c = 0 mod 4 or (n, p*)_q = 1]: 29715 cases, disagreements 0
+Theorem A'' Lemma D over K+ = [c = 0 mod 4 or n in N(K/K+)]: 29715 cases, disagreements 0
+Theorem A'' as stated (both): 29715 cases (10072 excluded), disagreements 0
+OK

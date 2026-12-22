@@ -1,0 +1,9 @@
+Theorem B (odd), n = 3 mod 4: sign component = [n = p s^2] and (sign + Lemma D) = [n = p s^2]: 436 cases (n, p), disagreements 0
+Theorem B (odd), n = 1 mod 4 (BR): sign component + Lemma D = [n = p s^2]: 195 cases, disagreements 0
+  n = 1 mod 4: (n, p) with n != p s^2 passing the rational sign component (excluded only by Lemma D): 71, first [(65, 5), (65, 13), (85, 5), (85, 17), (145, 5), (145, 29), (185, 5), (185, 37), (205, 5), (205, 41), (221, 13), (221, 17)]
+Theorem B (even, formal only), n = 4 mod 8: sign component = [p = 1 mod 4]: 183 cases, disagreements 0
+Theorem B (even, formal only), n = 4 mod 8: Lemma D = [4 | ord_p(2)]: 183 cases, disagreements 0
+  (n, p) passing the sign component but excluded by Lemma D: [(292, 73), (356, 89), (876, 73), (932, 233)]
+Theorem B (even, formal only), n = 0 mod 8: sign component and Lemma D always hold: 153 cases, failures 0
+Type (iv) (same centre and axis): sign component and Lemma D always hold: 942 cases (n, p), failures 0
+OK

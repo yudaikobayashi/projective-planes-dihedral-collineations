@@ -1,0 +1,5 @@
+forms.py self-test: product formula, bilinearity, (a,-a) = (a,1-a) = 1, Hasse invariant with multiplicities,
+  closed formula = Hasse-Minkowski, sums of two squares and x^2 - 2y^2 (n < 400) against direct search: ok
+Bruck-Ryser exceptions n <= 30: [6, 14, 21, 22, 30]
+Lenz-Block for the trivial group fails for n <= 30: [6, 14, 21, 22, 30]
+OK

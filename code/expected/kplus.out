@@ -1,0 +1,6 @@
+p = 3 (K+ = Q, theta = 3): symbols agree with the rational Hilbert symbol
+norm formula (product over the primes above r of (x, -theta) = (x, p*)_r) and product formula over K+: ok for p <= 31
+prod_j theta_j = p and theta_j = u_j^2 theta in Z[zeta_p] (p <= 23), so p = theta^((p-1)/2) mod squares
+splitting of 1596 pairs (r, p), r odd: group computation in (Z/4p)* = closed forms (K, L sharp) = symbols
+n in N(K/K+) at unramified primes => condition at p and (n, p*)_q = 1 for all q (n < 3000, p <= 29)
+OK

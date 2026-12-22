@@ -1,0 +1,39 @@
+Z4 non-scalar A^2 = -I          q =  5: g^2 homology, k =  2; orbit table True; Lemma F (2 characters) True; C3 congruence True
+Z4 scalar (homology of order 4) q =  5: g^2 homology, k =  6; orbit table True; Lemma F (2 characters) True; C3 congruence True
+Z4 non-scalar A^2 = -I          q = 13: g^2 homology, k =  2; orbit table True; Lemma F (2 characters) True; C3 congruence True
+Z4 scalar (homology of order 4) q = 13: g^2 homology, k = 14; orbit table True; Lemma F (2 characters) True; C3 congruence True
+Z4 q = 3 mod 4                  q =  7: g^2 homology, k =  0; orbit table True; Lemma F (2 characters) True; C3 congruence True
+Z4 unipotent                    q =  8: g^2 elation, k =  0; orbit table True; Lemma F (2 characters) True; C3 congruence True
+Q8 in SL(2, 5): t = 0, x = [2, 2, 2]; orbit table True; Lemma F (4 characters) True; C4 congruences True
+Q8 in SL(2, 13): t = 0, x = [2, 2, 2]; orbit table True; Lemma F (4 characters) True; C4 congruences True
+Q8 in SL(2, 17): t = 0, x = [2, 2, 2]; orbit table True; Lemma F (4 characters) True; C4 congruences True
+Dic_3  in SL(2,  7): c = 2, type (alpha) True; orbit table True; Lemma F (2 characters) True; Lemma D True; Theorem A'' True
+Dic_5  in SL(2, 11): c = 2, type (alpha) True; orbit table True; Lemma F (2 characters) True; Lemma D True; Theorem A'' True
+Dic_3  in SL(2, 11): c = 0, type (alpha) True; orbit table True; Lemma F (2 characters) True; Lemma D True; Theorem A'' True
+Dic_3  in SL(2, 19): c = 2, type (alpha) True; orbit table True; Lemma F (2 characters) True; Lemma D True; Theorem A'' True
+Dic_5  in SL(2, 19): c = 0, type (alpha) True; orbit table True; Lemma F (2 characters) True; Lemma D True; Theorem A'' True
+Dic_11 in SL(2, 23): c = 2, type (alpha) True; orbit table True; Lemma F (2 characters) True; Lemma D True; Theorem A'' True
+Dic_3  in SL(2, 23): c = 0, type (alpha) True; orbit table True; Lemma F (2 characters) True; Lemma D True; Theorem A'' True
+D4 in PGL(3,  5): triangle-triangle type True, k = 2; orbit table True; Lemma F (4 characters) True; C5 True
+D4 in PGL(3, 13): triangle-triangle type True, k = 2; orbit table True; Lemma F (4 characters) True; C5 True
+D4 in PGL(3, 17): triangle-triangle type True, k = 2; orbit table True; Lemma F (4 characters) True; C5 True
+D4 = UT(3, 2) in PGL(3, 8): type (II, II*); orbit tables (points, lines dual) True; Lemma F (4 characters) True; C7 True
+Negative controls (the same orbit tables at false orders):
+  Z4, n = 12, k = 0                                          fails (as stated)
+  Z4, n = 12, k = 8                                          fails (as stated)
+  Z4, n = 24, k = 4                                          fails (as stated)
+  Z4, n = 28, k = 0                                          fails (as stated)
+  Q8 with (t; x) = (0; 2, 2, 2), n = 65                      fails (as stated)
+  Q8 with (t; x) = (0; 2, 2, 2), n = 145                     fails (as stated)
+  Q8 with (t; x) = (0; 2, 2, 2), n = 185                     fails (as stated)
+  Dic_p with c = 2, n = 15, p = 7                            fails (as stated)
+  Dic_p with c = 2, n = 35, p = 17                           fails (as stated)
+  Dic_p with c = 2, n = 55, p = 3                            fails (as stated)
+  Dic_p with c = 2, n = 39, p = 19                           fails (as stated)
+  D4 triangle-triangle with k = 2, n = 65                    fails (as stated)
+  D4 triangle-triangle with k = 2, n = 145                   fails (as stated)
+  D4 of type (II, II*), n = 12                               fails (as stated)
+  D4 of type (II, II*), n = 24                               fails (as stated)
+  D4 of type (II, II*), n = 56                               fails (as stated)
+Negative controls passing (should be 0): 0
+OK

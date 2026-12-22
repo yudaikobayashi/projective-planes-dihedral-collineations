@@ -1,0 +1,14 @@
+(i) -1 = x^2 + y^2 in the unramified extension of Q_2 of degree f (claim: iff f even)
+   f = 1: False  (claim False)  ok
+   f = 2: True  (claim True)  ok
+   f = 3: False  (claim False)  ok
+   f = 4: True  (claim True)  ok
+   f = 5: False  (claim False)  ok
+   f = 6: True  (claim True)  ok
+(ii) theta = 4 - eta^2 a sum of two squares in Z[eta]/8 (claim: iff f+ even; also = (-1, theta) from kplus.py)
+   p =  3: f+ = 1, solvable mod 8: False, symbol (-1, theta) = 1: False  ok
+   p =  5: f+ = 2, solvable mod 8: True, symbol (-1, theta) = 1: True  ok
+   p =  7: f+ = 3, solvable mod 8: False, symbol (-1, theta) = 1: False  ok
+   p = 11: f+ = 5, solvable mod 8: False, symbol (-1, theta) = 1: False  ok
+   p = 13: f+ = 6, solvable mod 8: True, symbol (-1, theta) = 1: True  ok
+OK
