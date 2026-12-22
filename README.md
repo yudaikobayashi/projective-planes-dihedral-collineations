@@ -11,7 +11,7 @@
 In words: the theorems say that certain small symmetry groups, built from reflections, cannot occur in a projective plane of a given order unless the order satisfies a number-theoretic condition. The new ingredient is to read the incidence structure over the real cyclotomic field Q(ζ_p)⁺ instead of over Q.
 
 > **Status.** **Not peer reviewed.** All proofs are by hand (in the paper) and were re-derived independently; the arithmetic was checked by independently written programs, cleaned versions of which are in [`code/`](code/): every closed form against a direct Hasse–Minkowski test over Q and over Q(ζ_p)⁺ for n ≤ 1000, and positive controls in PG(2, q), where Lemma D was verified exactly in Z[ζ_p].
-> The method is classical: the rational congruence is due to Lenz (1962), as reported by Block (1967, §6); its sign-character form is Lemma 2.2 of the [order-15 paper](https://github.com/yudaikobayashi/projective-plane-order-15-collineation-group). The geometric parts of Theorems A and B are in Kantor (1976, (3.4)(iii), (iv)). For n = 12, Janko and van Trung (1981) excluded every non-abelian group of order 6. Lemma D at primes not dividing 2p is a special case of Lemma Q3 of the [order-20 repository](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group). We could not read Lander's book (1983) or Dembowski's book (1968), so we cannot rule out that some statements, in particular Theorem A, are known.
+> The method is classical: the rational congruence is due to Lenz (1962), as reported by Block (1967, §6); its sign-character form is Lemma 2.2 of the [order-15 paper](https://github.com/yudaikobayashi/projective-plane-order-15-collineation-group). The geometric parts of Theorems A and B are in Kantor (1976, (3.4)(iii), (iv)). For n = 12 nothing here is new: Akiyama, Suetake and Tanaka (2023) proved that a collineation group of a plane of order 12 has order 1, 2 or 3 (we have read only the abstract); Janko and van Trung (1981) had excluded the non-abelian groups of order 6. Lemma D at primes not dividing 2p is a special case of Lemma Q3 of the [order-20 repository](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group). We could not read Lander's book (1983) or Dembowski's book (1968), so we cannot rule out that some statements, in particular Theorem A, are known.
 > Most derivations and programs were made by AI (Claude, Anthropic) under the author's direction.
 
 ## Terms
@@ -31,9 +31,9 @@ Numbers as in the paper ([`paper/main.pdf`](paper/main.pdf)). Lists are for non-
 | Theorem A″ | 177 pairs (n, p): (15, 7), (35, 17), (39, 19), (51, 5), … |
 | Corollary A1 (inverted homology, n ≡ 1 mod 4) | 48 pairs: (85, 3), (85, 7), (117, 29), (145, 3), … |
 | Theorem B (odd) | 163 orders: 15, 35, 39, 51, 55, 65, 85, 87, 91, 95, … |
-| Theorem C3 (Z₄) | n = 12: k ∈ {4, 12}; n = 24: k ∈ {0, 8, 16, 24}; n = 28: k ∈ {4, 12, 20, 28} |
+| Theorem C3 (Z₄) | n = 24: k ∈ {0, 8, 16, 24}; n = 28: k ∈ {4, 12, 20, 28} |
 | Theorems C4, C5, C6 | 17 orders: 65, 145, 185, 265, 305, 377, … |
-| Theorem C7 | no D₄ for n ≡ 4 (mod 8) (12, 20, 28, …); 38 orders 24, 56, 88, 120, … |
+| Theorem C7 | no D₄ for n ≡ 4 (mod 8) (20, 28, …; for 12 known, see above); 38 orders 24, 56, 88, 120, … |
 
 **Where nothing new arises** (Section 8): the Klein four-group for n ≡ 1 (mod 4) and even n, Z₂³, Z₂ₚ, A₄, S₄, Frobenius groups of odd order (self-dual case), Q₈ for even n. The even analogue of Theorem B is empty: two involutory elations with a common centre commute (Remark 6.3). A dihedral group of (C, a)-homologies (all involutions with one centre and axis) gives no condition and is not excluded.
 
@@ -71,6 +71,7 @@ Paper and text: CC BY 4.0 (attribution required). Code: MIT. See [`LICENSE`](LIC
 
 ## References
 
+- K. Akiyama, C. Suetake and M. Tanaka, Projective planes of order 12 do not have a collineation group of order 4, *J. Combin. Des.* 31 (2023), 87–123 (abstract only).
 - R. Baer, Projectivities with fixed points on every line of the plane, *Bull. Amer. Math. Soc.* 52 (1946), 273–286.
 - R. E. Block, On the orbits of collineation groups, *Math. Z.* 96 (1967), 33–49.
 - R. H. Bruck and H. J. Ryser, The nonexistence of certain finite projective planes, *Canad. J. Math.* 1 (1949), 88–93.
